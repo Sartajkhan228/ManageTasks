@@ -1,0 +1,83 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Finish React project",
+      "description": "Complete the React challenge with context API",
+      "deadline": "2025-08-28",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": "2",
+      "title": "Read Redux Toolkit docs",
+      "description": "Go through official documentation and examples",
+      "deadline": "2025-09-01",
+      "completed": false,
+      "priority": "medium"
+    },
+    {
+      "id": "3563",
+      "title": "afda",
+      "description": "lsfkdja sfoasfjasldf0af aslfasdofisa flasf9asf slfasifas faslfsadif9as fksjfasifas fsfjasf0 ffasd",
+      "deadline": "2025-09-02",
+      "priority": "low",
+      "completed": false,
+      "pending": false
+    },
+    {
+      "id": "7cf6",
+      "title": "dgag",
+      "description": "lsfkdja sfoasfjasldf0af aslfasdofisa flasf9asf slfasifas faslfsadif9as fksjfasifas fsfjasf0 ffasd",
+      "deadline": "2025-09-02",
+      "priority": "low",
+      "completed": false,
+      "pending": false
+    },
+    {
+      "id": "3163",
+      "title": "anfday",
+      "description": "dlaf aslfafoe sdfokas dflasdfaosf aslfsaof asflasf fsfoasj fasofas fsajfoas fw",
+      "deadline": "2025-09-02",
+      "priority": "low",
+      "completed": false,
+      "pending": false
+    },
+    {
+      "id": "c523",
+      "title": "anfday",
+      "description": "dlaf aslfafoe sdfokas dflasdfaosf aslfsaof asflasf fsfoasj fasofas fsajfoas fw",
+      "deadline": "2025-09-02",
+      "priority": "low",
+      "completed": false,
+      "pending": false
+    },
+    {
+      "id": "60ba",
+      "title": "anfday",
+      "description": "dlaf aslfafoe sdfokas dflasdfaosf aslfsaof asflasf fsfoasj fasofas fsajfoas fw",
+      "deadline": "2025-09-02",
+      "priority": "low",
+      "completed": false,
+      "pending": false
+    },
+    {
+      "id": "2ff3",
+      "title": "anfday",
+      "description": "dlaf aslfafoe sdfokas dflasdfaosf aslfsaof asflasf fsfoasj fasofas fsajfoas fw",
+      "deadline": "2025-09-02",
+      "priority": "low",
+      "completed": false,
+      "pending": false
+    },
+    {
+      "id": "d803",
+      "title": "anfday",
+      "description": "dlaf aslfafoe sdfokas dflasdfaosf aslfsaof asflasf fsfoasj fasofas fsajfoas fw",
+      "deadline": "2025-09-02",
+      "priority": "low",
+      "completed": false,
+      "pending": false
+    }
+  ]
+}
